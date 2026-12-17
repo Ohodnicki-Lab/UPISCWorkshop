@@ -21,6 +21,7 @@ document.write('\
 \
 					<li><a href="#">Previous Workshops<a>\
 						<ul>\
+							<li><a href="Agenda2026.html">2026</a></li>\
 							<li><a href="Agenda2024.html">2024</a></li>\
 							<li><a href="Agenda2023.html">2023</a></li>\
 							<li><a href="Agenda2022.html">2022</a></li>\
@@ -28,7 +29,7 @@ document.write('\
 					</li>\
 \
 					<li style="white-space: nowrap;">\
-						<a href="Agenda2026.html" class="button primary">UPISC Workshop</a>\
+						<a href="Agenda2027.html" class="button primary">UPISC Workshop</a>\
 					</li>\
 \
 					<li style="white-space: nowrap;">\
